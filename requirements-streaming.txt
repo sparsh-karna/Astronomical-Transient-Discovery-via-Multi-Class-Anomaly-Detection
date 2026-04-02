@@ -1,0 +1,9 @@
+fastapi>=0.111
+uvicorn[standard]>=0.30
+kafka-python>=2.0
+requests>=2.32
+pandas>=2.2
+numpy>=2.1
+torch>=2.4
+scikit-learn>=1.5
+pyspark>=3.5
